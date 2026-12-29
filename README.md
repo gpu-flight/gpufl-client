@@ -27,12 +27,6 @@ To keep the initial design coherent, **we are not currently accepting major feat
 - Documentation improvements and typo fixes.
 - Feature requests and architectural suggestions via GitHub Issues.
 
-## Live Demo
-
-Try the portal with real session data - no sign-up required:
-
-**[Demo Link](https://demo.gpuflight.com)**
-
 ## Key Features
 
 - **Kernel Monitoring**: Automatically intercepts all CUDA kernel launches via CUPTI.
